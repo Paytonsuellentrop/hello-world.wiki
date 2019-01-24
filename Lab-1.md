@@ -1,23 +1,23 @@
 # Lab 1 - Well-Equipped
 
-# By: Joe Dvorak
+# By: Payton Suellentrop 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab was to get introduced to using the lab equipment that we will have to use in future labs. During this lab we had to practice using an Oscilloscope, a Function Generator, a generic DMM, a Fluke DMM, a capacitance meter, and a DC power supply. 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+4 resistors, 4 capacitors, and a proto board. 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+1. First, we were given four resistors and had to find the expected value of each resistor based on the color code and the chart below.
+![](http://elaterium.com/resistor-color-band-chart/ideas-collection-resistor-band-chart-kopepulsar-awesome-resistor-color-band-chart/)
+a. Then we measured the actual value of each resistor with a generic DMM and a Fluke DMM. 
+2. Second, we were given four capacitors and found the expected value of each capacitor by looking at the small writing on the capacitor. 
+a. Then we measured the actual value of each capacitor with the Fluke DMM and a capacitance meter. 
+3. Third, we got out the DC power supply and set the output of V1 and V2 to 1.5 V, 7 V, and 12 V respectively. At each of these voltages we measured the voltage output with the DMM. 
+a. We also measured the value of the 5 V output using the DMM. 
+4. Fourth, we connected the Function Generator to the proto board and set it to produce a 2 kHz sine wave. We then measured the amplitude and frequency five different ways. These ways were: 1) counting squares on the Oscilloscope screen, 2) using the movable cursors on the oscilloscope, 3) using the measurement features of the Oscilloscope, 4) using the generic DMM, and 5) using the Fluke DMM. 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+Generic DMM, Fluke DMM, and capacitance meter.
 # Test Procedures
-How did you test the system to get your results
+How did you test the system to get your results 
 # Test Results
 What are your results?
 # Discussion
