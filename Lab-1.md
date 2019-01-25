@@ -7,6 +7,7 @@ The goal of this lab was to get introduced to using the lab equipment that we wi
 4 resistors, 4 capacitors, and a proto board. 
 # Assembly Procedures
 1. First, we were given four resistors and had to find the expected value of each resistor based on the color code and the chart below.
+<img width="821" alt="screen shot 2019-01-24 at 1 47 47 pm" src="https://user-images.githubusercontent.com/46691831/51716254-1b391b80-200a-11e9-8b8e-9eb51305763d.png">
 
 a. Then we measured the actual value of each resistor with a generic DMM and a Fluke DMM. 
 2. Second, we were given four capacitors and found the expected value of each capacitor by looking at the small writing on the capacitor. 
