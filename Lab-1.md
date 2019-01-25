@@ -22,6 +22,8 @@ How did you test the system to get your results
 # Test Results
 Below is a chart for the expected value, the maximum/minimum values, and the measured values from the generic DMM and the Fluke DMM. 
 <img width="735" alt="screen shot 2019-01-24 at 3 13 42 pm" src="https://user-images.githubusercontent.com/46691831/51716573-48d29480-200b-11e9-920a-1eaa4d973ed2.png">
+Below is the chart for the expected value, the Fluke DMM value, and the capacitance meter value for the four different capacitors. 
+<img width="734" alt="screen shot 2019-01-24 at 9 31 58 pm" src="https://user-images.githubusercontent.com/46691831/51721409-abce2680-201f-11e9-9e1e-8a4fae3cfba4.png">
 
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
