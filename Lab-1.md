@@ -18,8 +18,10 @@ a. We also measured the value of the 5 V output using the DMM.
 # Test Equipment
 Generic DMM, Fluke DMM, and capacitance meter.
 # Test Procedures
-How did you test the system to get your results 
+How did you test the system to get your results
 # Test Results
-What are your results?
+Below is a chart for the expected value, the maximum/minimum values, and the measured values from the generic DMM and the Fluke DMM. 
+<img width="735" alt="screen shot 2019-01-24 at 3 13 42 pm" src="https://user-images.githubusercontent.com/46691831/51716573-48d29480-200b-11e9-920a-1eaa4d973ed2.png">
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
