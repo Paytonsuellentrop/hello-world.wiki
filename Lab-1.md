@@ -28,7 +28,6 @@ When setting V1 to 1.5 V, 7 V, and 12V, we measured 1.57 V, 7.06 V, and 11.92 V 
 After setting up a 2 kHz sine wave on the function generator and measuring the amplitude and frequency five different ways we got, 1. amplitude= 6 V, frequency= 2000 Hz 2. amplitude= 5.84 V, frequency= 2040 Hz 3. amplitude= 5.8 V, frequency= 2008 Hz 4. amplitude= 1.968 V (rms), frequency= 2005 Hz 5. amplitude= 1.968 V (rms), frequency= 2007 Hz.
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 For the resistors, all of the values were within the expected range except for the last one. The expected value was 62 ohms but both DMMs were reading around 82-83 ohms. This could have been because of human error or because of error from the DMMs. Overall, the Fluke DMM and the generic DMM agreed with each other. 
 For the capacitors, the instruments agreed with each other but the capacitance meter was more exact. This is to be expected. The instruments also agreed with the expected values. 
 For the D.C. power supply, all of the measured values were close to the expect value output. The measured 5 V output was the most exact. 
